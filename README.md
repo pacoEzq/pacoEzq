@@ -68,10 +68,11 @@ model-agnostic.
 | 7c | [Integrity, a Capsule Sealed to a Commit](https://community.sw.siemens.com/s/question/0D5Vb00001fgMSYKA2/preparing-cfd-output-for-large-language-models-7c10-integrity-a-capsule-sealed-to-a-commit) | cube wake |
 | 8a | [Transient Fields I, Time as Statistics: One Window of Whole Periods](https://community.sw.siemens.com/s/question/0D5Vb00001imOEMKA2/preparing-cfd-output-for-large-language-models-8a10-transient-fields-i-time-as-statistics-one-window-of-whole-periods) | cylinder, Re 100 |
 | 8b | [Transient Fields I, Time as Statistics: the Cycle Through Its Phase and Its Spectrum](https://community.sw.siemens.com/s/question/0D5Vb00001l7xXkKAI/preparing-cfd-output-for-large-language-models-8b10-transient-fields-i-time-as-statistics-the-cycle-through-its-phase-and-its-spectrum) | cylinder, Re 100 |
-| 9 | Transient fields II: modes | cylinder, Re 100 |
+| 9a | [Transient Fields II, Modes: a Field as Patterns and Coefficients](https://community.sw.siemens.com/s/question/0D5Vb00001obWbeKAE/preparing-cfd-output-for-large-language-models-9a10-transient-fields-ii-modes-a-field-as-patterns-and-coefficients) | cylinder, Re 100 |
+| 9b | Transient fields II, modes: a pair is a wave that travels | cylinder, Re 100 |
 | 10 | Confidentiality: what leaves the building | Ahmed body |
 
-Parts 1 to 8 are published (7a, 7b, 7c, 8a, 8b), along with 6b. The rest are in progress.
+Parts 1 to 9a are published (7a, 7b, 7c, 8a, 8b), along with 6b. The rest are in progress.
 
 ---
 
